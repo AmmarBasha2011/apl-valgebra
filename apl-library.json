@@ -1,0 +1,20 @@
+{
+  "name": "valgebra",
+  "package": "valgebra",
+  "version": "1.0.0",
+  "title": "مكتبة valgebra — مكتبة valgebra للغة APL للغة APL",
+  "description": "مكتبة valgebra للغة APL. كلمات عربية للغة APL تلف حزمة valgebra.",
+  "entry": "valgebra_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "valgebra"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "valgebra"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-valgebra"
+}
