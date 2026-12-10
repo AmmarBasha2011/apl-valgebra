@@ -3,7 +3,7 @@
  "package": "valgebra",
  "version": "1.0.0",
  "title": "مكتبة valgebra للغة APL",
- "description": "مكتبة valgebra للغة APL. كلمات عربية للغة APL تلف حزمة valgebra.",
+ "description": "تحقّق سريع من المخطّطات بجبر منطقي بأسماء عربية: القواعد والتحميل.",
  "entry": "valgebra_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
